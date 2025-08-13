@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJP - Clothing Store</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  <!-- favicon -->
+   <link rel="icon" href="https://icons.veryicon.com/png/o/clothes-accessories/new-in-spring-4/cotton-padded-clothes-5.png">
+
+  <style>
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+    }
+
+    body {
+      padding-top: 56px;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=1400&q=80')  center/cover no-repeat rgba(0, 0, 0, 0.9);
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+      
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .product-card img {
+      height: 300px;
+      object-fit: cover;
+    }
+    footer {
+      background: #212529;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <i class="fa-solid fa-shirt me-2" style="color: #ffffff; "></i>
+    <a class="navbar-brand" href="#">AJP Clothing</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="container">
+    <h1>Style That Speaks</h1>
+    <p class="lead">Discover the latest trends in fashion</p>
+    <a href="#shop" class="btn btn-light btn-lg">Shop Now</a>
+  </div>
+</section>
+
+<!-- Shop Section -->
+<section id="shop" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>Our Collection</h2>
+      <p class="lead">Fresh arrivals for every style</p>
+    </div>
+    <div class="row g-4">
+      <!-- Product 1 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/763864/01/mod01/fnd/IND/fmt/png/Scuderia-Ferrari-Team-Pro-Men's-Motorsport-Jacket" class="card-img-top" alt="Jacket">
+          <div class="card-body text-center">
+            <h5 class="card-title">Classic Jacket</h5>
+            <p class="card-text">$79.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Dress">
+          <div class="card-body text-center">
+            <h5 class="card-title">Summer Dress</h5>
+            <p class="card-text">$59.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="col-md-4">
+        <div class="card product-card shadow-sm">
+          <img src="https://blakelyclothing.com/cdn/shop/products/2011MIDRISHOODIED-2_800x.jpg?v=1666626254" class="card-img-top" alt="Hoodie">
+          <div class="card-body text-center">
+            <h5 class="card-title">Casual Hoodie</h5>
+            <p class="card-text">$49.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-3 col-sm-6">
+        <div class="card product-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Shirt">
+          <div class="card-body text-center">
+            <h5 class="card-title">Formal Shirt</h5>
+            <p class="card-text">$39.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 5 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card product-card shadow-sm">
+          <img src="https://i.etsystatic.com/19386202/r/il/4ed3a5/4709670767/il_570xN.4709670767_emd9.jpg" class="card-img-top" alt="T-Shirt">
+          <div class="card-body text-center">
+            <h5 class="card-title">Graphic Tee</h5>
+            <p class="card-text">$19.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 6 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card product-card shadow-sm">
+          <img src="https://organsk.com/cdn/shop/files/F-004-BX7.jpg?v=1723564646" class="card-img-top" alt="Pants">
+          <div class="card-body text-center">
+            <h5 class="card-title">Wide Legs</h5>
+            <p class="card-text">$45.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 7 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card product-card shadow-sm">
+          <img src="https://www.jiomart.com/images/product/original/rvztfsqrzl/fixup-trendy-stylish-puma-style-sneakers-for-men-white-product-images-rvztfsqrzl-1-202305171203.jpg?im=Resize=(500,630)" class="card-img-top" alt="Sneakers">
+          <div class="card-body text-center">
+            <h5 class="card-title">White Sneakers</h5>
+            <p class="card-text">$69.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>Contact Us</h2>
+      <p class="lead">We’d love to hear from you</p>
+    </div>
+    <form class="row g-3">
+      <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="col-md-6">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="col-12">
+        <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-success">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p class="mb-0">&copy; 2025 AJP Clothing. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
